@@ -62,6 +62,7 @@ O resultado fica em `src/bin/Release/net6.0-windows/win-x64/publish/`. O `-p:Deb
 
 ```text
 ├── Conta tempo.sln            # Solução do Visual Studio
+├── LICENSE                    # Licença MIT do projeto
 ├── README.md                  # Documentação do projeto
 └── src/
     ├── Conta tempo.csproj     # Projeto (.NET 6, Windows Forms)
@@ -71,3 +72,7 @@ O resultado fica em `src/bin/Release/net6.0-windows/win-x64/publish/`. O `-p:Deb
     ├── Form1.resx             # Recursos da janela (inclui o ícone)
     └── tempo-de-entrega.ico   # Ícone do aplicativo
 ```
+
+## Licença
+
+Este projeto é distribuído sob a licença MIT.
